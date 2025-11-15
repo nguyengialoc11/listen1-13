@@ -1,0 +1,499 @@
+{
+  "title": "APTIS LISTENING 1-13 (missing from ad_formatA)",
+  "items": [
+    {
+      "id": 579748571,
+      "question": "How does the man usually go to work?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "By car",
+          "correct": true
+        },
+        {
+          "text": "By plane",
+          "correct": false
+        },
+        {
+          "text": "By train",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 275150717,
+      "question": "Listen to a student talking about his study. What course is the student going to take this year?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "English",
+          "correct": false
+        },
+        {
+          "text": "Math",
+          "correct": false
+        },
+        {
+          "text": "Computer",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 379719334,
+      "question": "What did he leave at a friend’s house? / What did the man forget?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Wallet",
+          "correct": false
+        },
+        {
+          "text": "Phone",
+          "correct": false
+        },
+        {
+          "text": "Glasses",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 1282517528,
+      "question": "A man calls the teleshop. What is the teleshop number?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "201030",
+          "correct": true
+        },
+        {
+          "text": "102030",
+          "correct": false
+        },
+        {
+          "text": "301020",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 751645874,
+      "question": "How much does she think the bus fare will be?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "£3",
+          "correct": false
+        },
+        {
+          "text": "£2.5",
+          "correct": true
+        },
+        {
+          "text": "£2",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 1059912997,
+      "question": "How much does the flight in the morning cost?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "250 pounds",
+          "correct": false
+        },
+        {
+          "text": "350 pounds",
+          "correct": true
+        },
+        {
+          "text": "500 pounds",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 2038102432,
+      "question": "What does the man enjoy on his vacation?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Hiking in the mountains",
+          "correct": false
+        },
+        {
+          "text": "Playing soccer",
+          "correct": false
+        },
+        {
+          "text": "Swimming in the sea",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 1508849755,
+      "question": "Why should he be a doctor?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "With animals",
+          "correct": false
+        },
+        {
+          "text": "With people",
+          "correct": true
+        },
+        {
+          "text": "Alone",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 1933125759,
+      "question": "Why does the woman return the dress?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Because of its color",
+          "correct": false
+        },
+        {
+          "text": "Because of its size",
+          "correct": true
+        },
+        {
+          "text": "Because of its shape",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 1573258192,
+      "question": "What A call B for?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "to tell her he will be late",
+          "correct": true
+        },
+        {
+          "text": "explaining his tardiness",
+          "correct": false
+        },
+        {
+          "text": "informing her about his delay",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 594165586,
+      "question": "What was David’s last job?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "An electrician",
+          "correct": true
+        },
+        {
+          "text": "A doctor",
+          "correct": false
+        },
+        {
+          "text": "A teacher",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 1221115477,
+      "question": "What is this building currently used for?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "A restaurant",
+          "correct": false
+        },
+        {
+          "text": "A pharmacy",
+          "correct": false
+        },
+        {
+          "text": "A department store",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 803083980,
+      "question": "Where is library located?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "On the left of the square",
+          "correct": true
+        },
+        {
+          "text": "Behind the square",
+          "correct": false
+        },
+        {
+          "text": "In front of the square",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 922692965,
+      "question": "What is she talking about?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Her journey to work",
+          "correct": true
+        },
+        {
+          "text": "Her weekend plans",
+          "correct": false
+        },
+        {
+          "text": "Her favorite hobby",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 831989149,
+      "question": "What advice does she give to save money?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Put money into the bank",
+          "correct": false
+        },
+        {
+          "text": "Buy in bulk",
+          "correct": false
+        },
+        {
+          "text": "Use the public transport",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 1975779646,
+      "question": "What is she going to do this afternoon?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Go on a city tour",
+          "correct": true
+        },
+        {
+          "text": "Visit a museum",
+          "correct": false
+        },
+        {
+          "text": "Relax at home",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 669368603,
+      "question": "What is his favorite teacher?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Miss Taylor",
+          "correct": false
+        },
+        {
+          "text": "Mr. Styles",
+          "correct": false
+        },
+        {
+          "text": "Miss Brown",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 210681552,
+      "question": "A finance expert is giving advice. What shouldn’t young people do?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Ask for more money",
+          "correct": true
+        },
+        {
+          "text": "Put money into the bank",
+          "correct": false
+        },
+        {
+          "text": "Buy in bulk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 1848042480,
+      "question": "A woman is talking to the police. What did she lose?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "A wallet",
+          "correct": false
+        },
+        {
+          "text": "A phone",
+          "correct": false
+        },
+        {
+          "text": "A bag",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 1914705129,
+      "question": "How much is the coffee?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "6.99",
+          "correct": false
+        },
+        {
+          "text": "5.99",
+          "correct": true
+        },
+        {
+          "text": "4.99",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 1977650316,
+      "question": "Where will Luis meet Standar?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Bus station",
+          "correct": false
+        },
+        {
+          "text": "Outside the station",
+          "correct": true
+        },
+        {
+          "text": "Inside a restaurant",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 458588894,
+      "question": "What is the issue with the train?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Not enough seats",
+          "correct": true
+        },
+        {
+          "text": "Accident",
+          "correct": false
+        },
+        {
+          "text": "Not running on time",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 89026878,
+      "question": "Where did he find the key?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "In the front door",
+          "correct": true
+        },
+        {
+          "text": "In the garage",
+          "correct": false
+        },
+        {
+          "text": "By the window",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 854034835,
+      "question": "Where should Dan turn right?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "At the hospital",
+          "correct": false
+        },
+        {
+          "text": "At the traffic lights",
+          "correct": true
+        },
+        {
+          "text": "At the Mail Street",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 1272554146,
+      "question": "What is the main reason he gets late?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "Missed the train",
+          "correct": true
+        },
+        {
+          "text": "Overslept",
+          "correct": false
+        },
+        {
+          "text": "Forgot something",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 1985134408,
+      "question": "What’s the cheapest computer in the shop?",
+      "type": "radio",
+      "options": [
+        {
+          "text": "135",
+          "correct": true
+        },
+        {
+          "text": "513",
+          "correct": false
+        },
+        {
+          "text": "153",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}
